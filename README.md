@@ -182,7 +182,7 @@ VITE_APPWRITE_BUCKET_ID=YOUR_BUCKET_ID
 **Daim Ali**
 
 - GitHub: https://github.com/Daimx1214
-- LinkedIn: https://www.linkedin.com/in/daim-ali-318479380/
+- LinkedIn: https://www.linkedin.com/in/daimx1214/
 
 ---
 
