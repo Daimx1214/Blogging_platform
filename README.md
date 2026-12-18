@@ -1,5 +1,10 @@
 # 💻 Blogging Platform
 
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Appwrite](https://img.shields.io/badge/Appwrite-F02E65?style=flat-square&logo=appwrite&logoColor=white)
+
+
 A modern **Full Stack Blogging Platform** built with **React + Vite** and powered by **Appwrite** as the **Backend-as-a-Service (BaaS)**. This project allows users to create, manage, and explore blog posts with secure authentication, rich text editing, image uploads, and a responsive user interface.
 
 ---
