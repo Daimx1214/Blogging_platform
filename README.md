@@ -7,6 +7,8 @@
 
 A modern **Full Stack Blogging Platform** built with **React + Vite** and powered by **Appwrite** as the **Backend-as-a-Service (BaaS)**. This project allows users to create, manage, and explore blog posts with secure authentication, rich text editing, image uploads, and a responsive user interface.
 
+**Live demo:** https://blogging-platform-brown.vercel.app
+
 ---
 
 ## 📖 Overview
@@ -58,7 +60,7 @@ src/
 │
 ├── appwrite/
 │   ├── auth.js
-│   └── config.js
+│   └── configure.js
 │
 ├── components/
 │   ├── Header/
@@ -66,7 +68,6 @@ src/
 │   ├── post-form/
 │   ├── AuthLayout.jsx
 │   ├── Button.jsx
-│   ├── Input.jsx
 │   ├── Select.jsx
 │   └── index.js
 │
@@ -117,13 +118,13 @@ src/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/your-username/blogging-platform.git
+git clone https://github.com/Daimx1214/Blogging_platform.git
 ```
 
 ### Navigate into Project
 
 ```bash
-cd blogging-platform
+cd Blogging_platform
 ```
 
 ### Install Dependencies
@@ -182,12 +183,15 @@ VITE_APPWRITE_BUCKET_ID=YOUR_BUCKET_ID
 
 ---
 
-## 👨‍💻 Author
+## Author / Connect
 
-**Daim Ali**
+**Daim Ali** — Full Stack Developer (React, Node.js, ASP.NET Core, WordPress & SEO)
 
+- Portfolio: https://daim-portfolio-wine.vercel.app
 - GitHub: https://github.com/Daimx1214
-- LinkedIn: https://www.linkedin.com/in/daimx1214/
+- LinkedIn: https://www.linkedin.com/in/daimx1214
+- Fiverr: https://www.fiverr.com/daimx1214
+- Email: daimx1214@gmail.com
 
 ---
 
